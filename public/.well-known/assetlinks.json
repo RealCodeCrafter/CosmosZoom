@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.cosmos_zoom_phi.twa",
+        "sha256_cert_fingerprints": ["6F:C7:0C:30:C0:1D:53:D4:F2:AC:B9:63:10:06:91:52:E3:DB:DE:DF:46:36:F2:51:33:AB:0E:80:FA:FC:46:3D"]
+      }
+    }]
