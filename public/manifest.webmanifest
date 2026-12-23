@@ -1,0 +1,16 @@
+{
+  "name": "CosmosZoom",
+  "short_name": "CosmosZoom",
+  "description": "Koinotni 3D da o‘rganing: Yerdan Katta portlashgacha",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050508",
+  "theme_color": "#050508",
+  "lang": "uz",
+  "icons": [
+    { "src": "/cosmos-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
+

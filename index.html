@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/cosmos-icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>CosmosZoom — 3D Universe Explorer</title>
+    <meta name="description" content="Interactive 3D atlas of the universe: zoom from Earth to the edge of the observable universe. Planets, stars, nebulae, black holes and galaxies in 12 languages." />
+    <meta name="theme-color" content="#050508" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script>
+      try {
+        var l = localStorage.getItem('cz_lang');
+        if (l) { document.documentElement.lang = l; document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr'; }
+      } catch (e) {}
+    </script>
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="CosmosZoom" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CosmosZoom" />
+    <meta property="og:title" content="CosmosZoom — 3D Universe Explorer" />
+    <meta property="og:description" content="Interactive 3D atlas of the universe: zoom from Earth to the edge of the observable universe. Planets, stars, nebulae, black holes and galaxies in 12 languages." />
+    <meta property="og:url" content="https://themapofuniversebymammatsaliyevich.base44.app/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="CosmosZoom — 3D Universe Explorer" />
+    <meta name="twitter:description" content="Interactive 3D atlas of the universe: zoom from Earth to the edge of the observable universe. Planets, stars, nebulae, black holes and galaxies in 12 languages." />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
